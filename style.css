@@ -1,0 +1,190 @@
+html{
+    scroll-behavior: smooth;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body{
+    background-color: #888888;
+}
+
+header{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 50px;
+    background-color: rgb(255, 255, 255);
+    padding: 20px;
+}
+
+.nav{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.links{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    background-color: #eeeeee;
+    padding: 10px 50px;
+    border-radius: 50px;
+}
+.links a{
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+    font-weight: 500;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+.links a:hover{
+    color: #333;
+    transition: 0.3s;
+}
+.logo{
+    width: 80px;
+    height: 80px;
+    background-image: url(./img/logo.svg);
+    background-size: cover;
+}
+
+main{
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.convite-background{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: linear-gradient(to bottom, #664df3, #609ff1, #002753);
+}
+
+.convite{
+    width: 1000px;
+    height: 1000px;
+    background-size: cover;
+    background-image: url(./img/convite1.svg);
+}
+
+.content{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+}
+
+.content img{
+    width: 55%;
+}
+
+.mapa{
+    width: 100%;
+    height: 100vh;
+    background-image: linear-gradient(to bottom, #664df3, #609ff1, #002753);
+
+    padding: 20px;
+}
+
+.mapa img{
+    width: 100%;
+    height: 100%;
+    border-radius: 20px;
+}
+
+.cursos-container{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    background-color: #333;
+    color: white;
+}
+
+.cursos-container h1{
+    font-size: 100px;
+    text-transform:uppercase;
+}
+
+.cursos{
+    font-size: 30px;
+    text-align: left;
+    margin: 20px;
+}
+.cursos ul{
+    margin: 10px;
+}
+.cursos li{
+    margin: 5px;
+}
+ 
+.sobre{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: #ffffff;
+}
+
+.conteudo-sobre{
+    width: 70%;
+    height: auto;
+    font-size: 30px;
+    color: black;
+}
+.conteudo-sobre p{
+    text-align: justify;
+}
+
+.descricao{
+    margin: 50px 0;
+}
+
+.inscricao{
+    display: flex;
+    justify-content: center;
+    align-items: left;
+    gap: 20px;
+    flex-direction: column;
+}
+
+.conteudo-sobre a{
+    background-color: #333;
+    color: white;
+    border-radius: 10px;
+    text-decoration: none;
+    width: 200px;
+    text-align: center;
+    padding: 10px 20px;
+}
+
+footer{
+    width: 100%;
+    height: 100px;
+    background-color: #222;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
